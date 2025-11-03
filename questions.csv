@@ -1,0 +1,6 @@
+question,optionA,optionB,optionC,correct
+p5.js 的 setup() 函式會執行幾次?,1,2,重複,1
+p5.js 中用來畫圓形的函式是?,rect,ellipse,triangle,B
+p5.s 中用來設定背景顏色的函式是?,fill,stroke,background,C
+10 * 5 等於多少?,50,55,60,A
+p5.js 是基於什麼語言的函式庫?,Python,Java,JavaScript,C
